@@ -191,32 +191,6 @@ To add a new language:
 - **Images** — Consider converting to WebP + lazy loading
 - **jsPDF** — Only loaded on booking pages
 
-## 📦 Deployment
-
-### GitHub Pages
-1. Push to `main` branch
-2. Settings → Pages → Source: `Deploy from branch` → `main` / `/root`
-3. Available at `https://username.github.io/fitnes-center-web-site/`
-
-### Netlify / Vercel
-```bash
-# Drag & drop folder, or:
-netlify deploy --prod --dir .
-vercel --prod .
-```
-
-### Apache / Nginx
-```nginx
-# Nginx example
-server {
-    listen 80;
-    server_name fitness.example.com;
-    root /var/www/fitnes-center-web-site;
-    index index.html;
-    location / { try_files $uri $uri/ =404; }
-}
-```
-
 ## 📄 License
 
 MIT — Free to use, modify, and distribute.
